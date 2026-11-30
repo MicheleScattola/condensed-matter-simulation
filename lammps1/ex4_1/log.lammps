@@ -76,20 +76,20 @@ Per MPI rank memory allocation (min/avg/max) = 3.251 | 3.26 | 3.268 Mbytes
  1                   1000   6.3465512      0.32008433    -0.49945145     0.81953578     363.0143               0 
  2                   2000   6.390627       0.16038518    -0.66484214     0.82522733     182.55634              0 
  3                   3000   6.4722097      0.11414686    -0.72161531     0.83576217     113.48942              0 
-Loop time of 2.33509 on 6 procs for 3000 steps with 1000 atoms
+Loop time of 2.38366 on 6 procs for 3000 steps with 1000 atoms
 
-Performance: 111.002 ns/day, 0.216 hours/ns, 1284.745 timesteps/s, 1.285 Matom-step/s
-96.1% CPU use with 6 MPI tasks x no OpenMP threads
+Performance: 108.740 ns/day, 0.221 hours/ns, 1258.568 timesteps/s, 1.259 Matom-step/s
+96.3% CPU use with 6 MPI tasks x no OpenMP threads
 
 MPI task timing breakdown:
 Section |  min time  |  avg time  |  max time  |%varavg| %total
 ---------------------------------------------------------------
-Pair    | 1.5604     | 1.7901     | 2.0796     |  12.1 | 76.66
+Pair    | 1.5615     | 1.7965     | 2.1153     |  12.9 | 75.37
 Neigh   | 0          | 0          | 0          |   0.0 |  0.00
-Comm    | 0.19233    | 0.48404    | 0.71441    |  23.5 | 20.73
-Output  | 3.4114e-05 | 4.1294e-05 | 6.3597e-05 |   0.0 |  0.00
-Modify  | 0.027164   | 0.029111   | 0.031612   |   0.9 |  1.25
-Other   |            | 0.03178    |            |       |  1.36
+Comm    | 0.20631    | 0.52614    | 0.76433    |  24.0 | 22.07
+Output  | 3.2998e-05 | 4.0133e-05 | 5.8811e-05 |   0.0 |  0.00
+Modify  | 0.027387   | 0.029491   | 0.031956   |   1.0 |  1.24
+Other   |            | 0.03146    |            |       |  1.32
 
 Nlocal:        166.667 ave         182 max         155 min
 Histogram: 2 1 0 0 0 0 2 0 0 1
@@ -121,20 +121,20 @@ Per MPI rank memory allocation (min/avg/max) = 3.251 | 3.26 | 3.268 Mbytes
  8                   8000   298.0941       38.633234      0.14007938     38.493155      5057.4459              0 
  9                   9000   303.15681      39.426056      0.27914856     39.146907      5263.5344              0 
  10                 10000   306.21203      39.724999      0.18356848     39.541431      5232.414               0 
-Loop time of 5.66506 on 6 procs for 7000 steps with 1000 atoms
+Loop time of 5.62578 on 6 procs for 7000 steps with 1000 atoms
 
-Performance: 106.760 ns/day, 0.225 hours/ns, 1235.645 timesteps/s, 1.236 Matom-step/s
-96.5% CPU use with 6 MPI tasks x no OpenMP threads
+Performance: 107.505 ns/day, 0.223 hours/ns, 1244.273 timesteps/s, 1.244 Matom-step/s
+96.2% CPU use with 6 MPI tasks x no OpenMP threads
 
 MPI task timing breakdown:
 Section |  min time  |  avg time  |  max time  |%varavg| %total
 ---------------------------------------------------------------
-Pair    | 3.7368     | 4.2298     | 4.8791     |  19.2 | 74.66
-Neigh   | 0.084694   | 0.090754   | 0.097242   |   1.5 |  1.60
-Comm    | 0.55542    | 1.2173     | 1.7185     |  36.4 | 21.49
-Output  | 9.436e-05  | 0.00011156 | 0.00017053 |   0.0 |  0.00
-Modify  | 0.045822   | 0.048656   | 0.052304   |   1.2 |  0.86
-Other   |            | 0.07843    |            |       |  1.38
+Pair    | 3.7356     | 4.2047     | 4.8644     |  19.3 | 74.74
+Neigh   | 0.084186   | 0.0901     | 0.097415   |   1.8 |  1.60
+Comm    | 0.53224    | 1.2019     | 1.6877     |  36.8 | 21.36
+Output  | 8.3234e-05 | 9.871e-05  | 0.00014236 |   0.0 |  0.00
+Modify  | 0.045476   | 0.049356   | 0.052497   |   1.2 |  0.88
+Other   |            | 0.07965    |            |       |  1.42
 
 Nlocal:        166.667 ave         186 max         150 min
 Histogram: 2 0 0 0 1 1 0 1 0 1
