@@ -1,1 +1,4 @@
 wetting of a water droplet on gold surface
+
+# Fitting for wetting angle
+The fitting method of the wetting angle has been inspired by the referenced paper in `elastica_Langmuir.pdf` (`DOI: 10.1021/acs.langmuir.3c01259`).
