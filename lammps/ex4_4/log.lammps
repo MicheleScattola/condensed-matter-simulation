@@ -1,0 +1,8 @@
+LAMMPS (2 Aug 2023 - Update 1)
+
+units           metal                   # eV, Ang, ps
+variable        kcal_mol equal 43.36e-3 # eV
+atom_style      full
+boundary        p p p
+processors      * * 1
+log		none
