@@ -1,0 +1,1183 @@
+
+
+*******************************************************************************
+Sat Dec  5 12:22:09 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = sqrt(R**2 - (x-x0)**2 - (y-y0)**2) + z0
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 5.7118040795e+01   0.00e+00  2.66e+01    2.456591e+01   2.234091e+01   1.530987e+01   1.050435e+01
+   6 2.7355469681e+01  -1.83e-01  2.66e+00    2.382704e+01   2.238948e+01   1.466957e+01   1.211907e+01
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 27.3555
+rel. change during last iteration : -1.83317e-06
+
+degrees of freedom    (FIT_NDF)                        : 19
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.1999
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.43976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 23.827           +/- 0.1595       (0.6694%)
+y0              = 22.3895          +/- 0.3037       (1.357%)
+R               = 14.6696          +/- 0.3345       (2.28%)
+z0              = 12.1191          +/- 0.6648       (5.486%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.136  1.000 
+R               0.239 -0.393  1.000 
+z0             -0.195  0.225 -0.915  1.000 
+
+
+*******************************************************************************
+Sat Dec  5 12:22:39 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = sqrt(R**2 - (x-x0)**2 - (y-y0)**2) + z0
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 5.7118040795e+01   0.00e+00  2.66e+01    2.456591e+01   2.234091e+01   1.530987e+01   1.050435e+01
+   6 2.7355469681e+01  -1.83e-01  2.66e+00    2.382704e+01   2.238948e+01   1.466957e+01   1.211907e+01
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 27.3555
+rel. change during last iteration : -1.83317e-06
+
+degrees of freedom    (FIT_NDF)                        : 19
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.1999
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.43976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 23.827           +/- 0.1595       (0.6694%)
+y0              = 22.3895          +/- 0.3037       (1.357%)
+R               = 14.6696          +/- 0.3345       (2.28%)
+z0              = 12.1191          +/- 0.6648       (5.486%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.136  1.000 
+R               0.239 -0.393  1.000 
+z0             -0.195  0.225 -0.915  1.000 
+
+
+*******************************************************************************
+Sat Dec  5 12:25:20 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = sqrt(R**2 - (x-x0)**2 - (y-y0)**2) + z0
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sat Dec  5 12:31:18 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = sqrt(R**2 - (x-x0)**2 - (y-y0)**2) + z0
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 5.7118040795e+01   0.00e+00  2.66e+01    2.456591e+01   2.234091e+01   1.530987e+01   1.050435e+01
+   6 2.7355469681e+01  -1.83e-01  2.66e+00    2.382704e+01   2.238948e+01   1.466957e+01   1.211907e+01
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 27.3555
+rel. change during last iteration : -1.83317e-06
+
+degrees of freedom    (FIT_NDF)                        : 19
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.1999
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.43976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 23.827           +/- 0.1595       (0.6694%)
+y0              = 22.3895          +/- 0.3037       (1.357%)
+R               = 14.6696          +/- 0.3345       (2.28%)
+z0              = 12.1191          +/- 0.6648       (5.486%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.136  1.000 
+R               0.239 -0.393  1.000 
+z0             -0.195  0.225 -0.915  1.000 
+
+
+*******************************************************************************
+Sat Dec  5 12:31:57 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = sqrt(max(0,R**2 - (x-x0)**2 - (y-y0)**2)) + z0
+fitted parameters initialized with current variable values
+
+
+
+*******************************************************************************
+Sat Dec  5 12:32:15 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 5.7118040795e+01   0.00e+00  2.66e+01    2.456591e+01   2.234091e+01   1.530987e+01   1.050435e+01
+   6 2.7355469681e+01  -1.83e-01  2.66e+00    2.382704e+01   2.238948e+01   1.466957e+01   1.211907e+01
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 27.3555
+rel. change during last iteration : -1.83317e-06
+
+degrees of freedom    (FIT_NDF)                        : 19
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.1999
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.43976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 23.827           +/- 0.1595       (0.6694%)
+y0              = 22.3895          +/- 0.3037       (1.357%)
+R               = 14.6696          +/- 0.3345       (2.28%)
+z0              = 12.1191          +/- 0.6648       (5.486%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.136  1.000 
+R               0.239 -0.393  1.000 
+z0             -0.195  0.225 -0.915  1.000 
+
+
+*******************************************************************************
+Sat Dec  5 12:32:47 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:35:08 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:35:49 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:36:43 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:37:27 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:38:00 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:44:21 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 23
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 5.7118040795e+01   0.00e+00  2.66e+01    2.456591e+01   2.234091e+01   1.530987e+01   1.050435e+01
+   6 2.7355469681e+01  -1.83e-01  2.66e+00    2.382704e+01   2.238948e+01   1.466957e+01   1.211907e+01
+
+After 6 iterations the fit converged.
+final sum of squares of residuals : 27.3555
+rel. change during last iteration : -1.83317e-06
+
+degrees of freedom    (FIT_NDF)                        : 19
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.1999
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.43976
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 23.827           +/- 0.1595       (0.6694%)
+y0              = 22.3895          +/- 0.3037       (1.357%)
+R               = 14.6696          +/- 0.3345       (2.28%)
+z0              = 12.1191          +/- 0.6648       (5.486%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.136  1.000 
+R               0.239 -0.393  1.000 
+z0             -0.195  0.225 -0.915  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:45:44 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:46:23 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:46:51 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:47:13 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:47:25 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:47:36 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:48:23 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:48:45 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:49:21 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:49:57 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:50:34 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:50:50 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:51:54 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:52:24 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:52:34 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
+
+
+*******************************************************************************
+Sun Dec  6 11:53:59 2026
+
+
+FIT:    data read from "oxygen_skin.dat" using 1:2:3
+        format = x:y:z
+        #datapoints = 33
+        residuals are weighted equally (unit weight)
+
+function used for fitting: h(x,y)
+	h(x,y) = safesqrt(q(x,y)) + z0
+	q(x,y) = R**2 - (x-x0)**2 - (y-y0)**2
+	safesqrt(v) = sqrt(v > 0 ? v : 0)
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   x0            y0            R             z0           
+   0 2.7923724428e+02   0.00e+00  2.47e+01    2.456591e+01   2.234091e+01   1.400000e+01   1.083182e+01
+   9 5.1118379944e+01   0.00e+00  2.47e+07    2.483530e+01   2.265669e+01   1.267660e+01   1.547551e+01
+
+After 9 iterations the fit converged.
+final sum of squares of residuals : 51.1184
+rel. change during last iteration : 0
+
+degrees of freedom    (FIT_NDF)                        : 29
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.32767
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.7627
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+x0              = 24.8353          +/- 0.1947       (0.784%)
+y0              = 22.6567          +/- 0.1876       (0.8279%)
+R               = 12.6766          +/- 0.1651       (1.302%)
+z0              = 15.4755          +/- 0.329        (2.126%)
+
+correlation matrix of the fit parameters:
+                x0     y0     R      z0     
+x0              1.000 
+y0             -0.920  1.000 
+R              -0.726  0.876  1.000 
+z0              0.395 -0.515 -0.688  1.000 
