@@ -1,0 +1,90 @@
+
+
+*******************************************************************************
+Mon Dec  7 11:50:54 2026
+
+
+FIT:    data read from "msd.dat" u ($1/1000):($2/100)
+        format = x:z
+        #datapoints = 1001
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=a*x
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.5703188225e+07   0.00e+00  1.44e+02    5.000000e+01
+   3 1.4403257142e+03  -1.08e-07  1.44e-01    6.625045e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 1440.33
+rel. change during last iteration : -1.08357e-12
+
+degrees of freedom    (FIT_NDF)                        : 1000
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.20014
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.44033
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 6.62504          +/- 0.01314      (0.1983%)
+
+
+*******************************************************************************
+Mon Dec  7 11:52:28 2026
+
+
+FIT:    data read from "msd.dat" u ($1/1000):($2/100)
+        format = x:z
+        #datapoints = 1001
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=a*x
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.5703188225e+07   0.00e+00  1.44e+02    5.000000e+01
+   3 1.4403257142e+03  -1.08e-07  1.44e-01    6.625045e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 1440.33
+rel. change during last iteration : -1.08357e-12
+
+degrees of freedom    (FIT_NDF)                        : 1000
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.20014
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.44033
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 6.62504          +/- 0.01314      (0.1983%)
+
+
+*******************************************************************************
+Mon Dec  7 12:03:12 2026
+
+
+FIT:    data read from "msd.dat" u ($1/1000):($2/100)
+        format = x:z
+        #datapoints = 1001
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x)=a*x
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.5703188225e+07   0.00e+00  1.44e+02    5.000000e+01
+   3 1.4403257142e+03  -1.08e-07  1.44e-01    6.625045e+00
+
+After 3 iterations the fit converged.
+final sum of squares of residuals : 1440.33
+rel. change during last iteration : -1.08357e-12
+
+degrees of freedom    (FIT_NDF)                        : 1000
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.20014
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.44033
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 6.62504          +/- 0.01314      (0.1983%)
